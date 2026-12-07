@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arjun Niroula — Graphic Designer, Motion, CGI & VFX</title>
+<meta name="description" content="Arjun Niroula — multidisciplinary designer specializing in graphic design, motion graphics, CGI and VFX. 4+ years creating visuals that engage and inspire.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d0d10;--card:#17171c;--fg:#f4f2ee;--mut:#9a98a0;--acc:#ff5a36;--line:#26262d}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 Inter,system-ui,sans-serif}
+h1,h2,h3,.logo{font-family:'Space Grotesk',system-ui,sans-serif}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:20;background:rgba(13,13,16,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
+.logo{font-weight:700;font-size:20px}.logo b{color:var(--acc)}
+nav ul{display:flex;gap:28px;list-style:none;font-size:14px;color:var(--mut)}
+nav ul a:hover{color:var(--fg)}
+.hero{padding:110px 0 70px}
+.eyebrow{color:var(--acc);font-weight:500;letter-spacing:.14em;text-transform:uppercase;font-size:13px}
+.hero h1{font-size:clamp(40px,7.5vw,92px);line-height:1.02;letter-spacing:-.03em;margin:18px 0 24px;max-width:15ch}
+.hero h1 span{color:var(--acc)}
+.hero p{color:var(--mut);max-width:560px;font-size:18px}
+.cta{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap}
+.btn{padding:13px 26px;border-radius:99px;font-weight:500;border:1px solid var(--line);transition:.2s}
+.btn.p{background:var(--acc);border-color:var(--acc);color:#fff}
+.btn:hover{transform:translateY(-2px);border-color:var(--acc)}
+.stats{display:flex;gap:48px;margin-top:64px;flex-wrap:wrap}
+.stats div{font-size:13px;color:var(--mut)}.stats strong{display:block;font:700 34px 'Space Grotesk';color:var(--fg)}
+section{padding:70px 0}
+h2{font-size:clamp(30px,4vw,48px);letter-spacing:-.02em;margin-bottom:28px}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:32px}
+.filters button{background:none;color:var(--mut);border:1px solid var(--line);padding:8px 18px;border-radius:99px;font:inherit;font-size:14px;cursor:pointer;transition:.2s}
+.filters button:hover{color:var(--fg)}
+.filters button.on{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.grid{columns:3 300px;column-gap:18px}
+.item{break-inside:avoid;margin-bottom:18px;position:relative;border-radius:14px;overflow:hidden;background:var(--card);cursor:pointer;display:block;width:100%;border:0;padding:0;text-align:left;color:inherit}
+.item img{display:block;width:100%;height:auto;transition:transform .5s}
+.item:hover img{transform:scale(1.04)}
+.item .cap{position:absolute;inset:auto 0 0;padding:44px 16px 14px;background:linear-gradient(transparent,rgba(0,0,0,.85));opacity:0;transform:translateY(8px);transition:.3s}
+.item:hover .cap,.item:focus-visible .cap{opacity:1;transform:none}
+.cap h3{font-size:17px}.cap span{font-size:12px;color:#ccc}
+.badge{position:absolute;top:12px;right:12px;background:rgba(0,0,0,.65);border-radius:99px;padding:3px 11px;font-size:12px}
+.play:after{content:"";position:absolute;left:50%;top:50%;width:58px;height:58px;margin:-29px;border-radius:50%;background:rgba(255,90,54,.92) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='white' d='M9 6.5v11l9-5.5z'/%3E%3C/svg%3E") center/32px no-repeat}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.about p{color:var(--mut);margin-bottom:16px}
+.tags{display:flex;flex-wrap:wrap;gap:10px}
+.tags span{border:1px solid var(--line);padding:7px 15px;border-radius:99px;font-size:14px}
+.skills h3{font-size:14px;color:var(--acc);text-transform:uppercase;letter-spacing:.1em;margin:0 0 12px}
+.skills div+h3{margin-top:26px}
+.contact{text-align:center;border-top:1px solid var(--line)}
+.contact a.mail{font:700 clamp(26px,5vw,56px) 'Space Grotesk';color:var(--acc);display:inline-block;margin:6px 0 24px;word-break:break-all}
+footer{padding:28px 0;text-align:center;color:var(--mut);font-size:13px;border-top:1px solid var(--line)}
+#lb{position:fixed;inset:0;background:rgba(5,5,7,.96);z-index:50;display:none;flex-direction:column;align-items:center;justify-content:center;padding:56px 70px 34px}
+#lb.open{display:flex}
+#lb .stage{flex:1;min-height:0;width:100%;display:flex;align-items:center;justify-content:center}
+#lb img,#lb video{max-width:100%;max-height:100%;border-radius:8px;object-fit:contain}
+#lb .meta{margin-top:14px;text-align:center}#lb .meta small{color:var(--mut)}
+#lb button{position:absolute;background:rgba(255,255,255,.1);color:#fff;border:0;width:44px;height:44px;border-radius:50%;font-size:22px;cursor:pointer}
+#lb button:hover{background:var(--acc)}
+#x{top:14px;right:18px}#pv{left:14px;top:50%}#nx{right:14px;top:50%}
+@media(max-width:760px){nav ul{display:none}.about{grid-template-columns:1fr;gap:36px}.hero{padding-top:70px}#lb{padding:56px 12px 24px}#pv,#nx{top:auto;bottom:10px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="logo" href="#top">Arjun<b>.</b>Niroula</a>
+<ul><li><a href="#work">Work</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+<p class="eyebrow">Graphic Designer &amp; Video Editor</p>
+<h1>I design brands and cut stories that <span>get noticed.</span></h1>
+<p>Multidisciplinary designer specializing in Graphic, Motion, CGI and VFX — creating visuals that engage and inspire.</p>
+<div class="cta"><a class="btn p" href="#work">View my work</a><a class="btn" href="#contact">Let’s talk</a></div>
+<div class="stats"><div><strong>4+</strong>Years experience</div><div><strong>30</strong>Projects shown</div><div><strong>4</strong>Specialties: Graphic, Motion, CGI &amp; VFX</div></div>
+</div></header>
+
+<section id="work"><div class="wrap">
+<h2>Selected work</h2>
+<div class="filters" id="filters"></div>
+<div class="grid" id="grid"></div>
+</div></section>
+
+<section id="about"><div class="wrap about">
+<div><h2>About</h2>
+<p>I’m a multidisciplinary designer specializing in Graphic, Motion, CGI and VFX, with 4+ years of experience creating visuals that engage and inspire.</p>
+<p>I’ve worked with brands and clients to:</p>
+<ul style="color:var(--mut);margin:0 0 16px 20px"><li>Deliver animations for social campaigns</li><li>Build branding assets from concept to final</li><li>Help elevate visual storytelling across digital platforms</li></ul>
+<p><strong style="color:var(--fg)">Let’s connect!</strong></p></div>
+<div class="skills"><h3>Design</h3><div class="tags"><span>Branding</span><span>Packaging</span><span>Print &amp; Brochures</span><span>Typography</span><span>Mockups</span><span>Thumbnails</span></div>
+<h3>Video &amp; Motion</h3><div class="tags"><span>Video Editing</span><span>Motion Graphics</span><span>Logo Animation</span><span>CGI</span><span>VFX</span><span>3D Visuals</span></div>
+<h3>Tools</h3><div class="tags"><span>Photoshop</span><span>Illustrator</span><span>After Effects</span><span>Premiere Pro</span><span>Blender</span><span>AI Tools</span></div></div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+<p class="eyebrow">Have a project?</p>
+<a class="mail" href="mailto:niroula.arun2222@gmail.com">niroula.arun2222@gmail.com</a>
+<p style="margin-bottom:22px"><a href="tel:+971502065750" style="font-size:20px">+971 50 206 5750</a></p>
+<div class="cta" style="justify-content:center"><a class="btn" href="https://www.behance.net/arjunniroula" target="_blank" rel="noopener">Behance</a><a class="btn" href="https://www.linkedin.com/in/arjun-niroula-081511231/" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://wa.me/971502065750" target="_blank" rel="noopener">WhatsApp</a></div>
+</div></section>
+<footer>© <span id="yr"></span> Arjun Niroula. All rights reserved.</footer>
+
+<div id="lb" role="dialog" aria-modal="true"><button id="x" aria-label="Close">×</button><button id="pv" aria-label="Previous">‹</button><button id="nx" aria-label="Next">›</button>
+<div class="stage" id="stage"></div><div class="meta"><div id="mt"></div><small id="ms"></small></div></div>
+
+<script>
+const I='assets/img/',V='assets/vid/';
+const img=(n,t,c,extra={})=>({t,c,k:'img',th:I+n+'-t.webp',slides:[I+n+'-f.webp'],...extra});
+const vid=(n,t,c)=>({t,c,k:'vid',th:V+n+'.jpg',slides:[V+n+'.mp4']});
+const br=[1,2,3,4,5,6,7,8].map(i=>I+'offer-brochure-'+i+'-f.webp');
+const prof=Array.from({length:26},(_,i)=>'assets/profile/p-'+String(i+1).padStart(2,'0')+'.jpg');
+const items=[
+ {t:'Mega Price Blast — Offer Brochure',c:'Print & Branding',k:'img',th:I+'offer-brochure-1-t.webp',slides:br,pages:8},
+ vid('video-1','Video Edit — Sample 1','Video Editing'),
+ img('product-design-product-packet-design1','Milk Powder Pouch Design','Packaging'),
+ img('youtube-thumbnail-youtube-thumbnail4','The Untold Mystery','YouTube Thumbnails'),
+ vid('motion-2','Logo Animation — Digital Yeti','Motion Graphics'),
+ img('3d-image-3d-image1','3D Render — Cube','3D & CGI'),
+ img('mockup-tissue-box-design-mockup1','Tissue Box Mockup','Packaging'),
+ img('food-menu-food-menu1','Food Menu','Print & Branding'),
+ img('youtube-thumbnail-youtube-thumbnail2','Investing in Stocks','YouTube Thumbnails'),
+ vid('video-2','Video Edit — Sample 2','Video Editing'),
+ img('3d-image-3d-image2','3D Render — Earth','3D & CGI'),
+ img('mockup-tissue-box-design-mockup2','Tissue Box Mockup','Packaging'),
+ img('product-design-product-packet-design2','Instant Milk Powder Pack','Packaging'),
+ img('community','WhatsApp Community Post','Print & Branding'),
+ vid('motion-1','Typography & Motion Graphics','Motion Graphics'),
+ img('3d-image-3d-image3','3D Render — Teapot','3D & CGI'),
+ img('youtube-thumbnail-youtube-thumbnail1','Real Estate Market Update','YouTube Thumbnails'),
+ vid('cgi-1','CGI Video — Image to 3D','3D & CGI'),
+ img('cards-business-card1','Business Card — Gold Ornament','Print & Branding'),
+ img('3d-image-3d-image4','3D Render — Product Reveal','3D & CGI'),
+ img('cards-id-card1','ID Card — Front','Print & Branding'),
+ img('cards-id-card2','ID Card — Back','Print & Branding'),
+ img('youtube-thumbnail-youtube-thumbnail5','Dark Truths Uncovered','YouTube Thumbnails'),
+ vid('cgi-2','CGI Video — Video Compositing','3D & CGI'),
+ img('mockup-tissue-box-design-mockup3','Tissue Box Mockup','Packaging'),
+ img('cards-business-card2','Business Card — Back','Print & Branding'),
+ img('3d-image-3d-image5','3D Render — Virus','3D & CGI'),
+ img('youtube-thumbnail-youtube-thumbnail3','Best Free Marketing Courses','YouTube Thumbnails'),
+ img('3d-image-3d-image6','3D Render — Stool & Apple','3D & CGI'),
+ img('thermal-roll','Thermal Roll Print Layout','Packaging'),
+ {t:'Company Profile',c:'Print & Branding',k:'img',th:prof[0],slides:prof,pages:26}
+];
+const cats=['All',...new Set(items.map(i=>i.c))];
+const $=s=>document.querySelector(s),grid=$('#grid');
+$('#yr').textContent=new Date().getFullYear();
+cats.forEach((c,i)=>{const b=document.createElement('button');b.textContent=c;if(!i)b.className='on';b.onclick=()=>{document.querySelectorAll('#filters button').forEach(x=>x.classList.toggle('on',x===b));render(c)};$('#filters').append(b)});
+let shown=[];
+function render(c){shown=items.filter(i=>c==='All'||i.c===c);grid.innerHTML='';
+ shown.forEach((it,n)=>{const b=document.createElement('button');b.className='item'+(it.k==='vid'?' play':'');
+  b.innerHTML=`<img src="${it.th}" alt="${it.t}" loading="lazy">${it.pages?`<span class="badge">${it.pages} pages</span>`:''}<div class="cap"><h3>${it.t}</h3><span>${it.c}</span></div>`;
+  b.onclick=()=>open(n);grid.append(b)})}
+let cur=0,sl=0;
+function open(n){cur=n;sl=0;$('#lb').classList.add('open');document.body.style.overflow='hidden';show()}
+function close(){$('#lb').classList.remove('open');$('#stage').innerHTML='';document.body.style.overflow=''}
+function show(){const it=shown[cur],s=it.slides[sl];
+ $('#stage').innerHTML=it.k==='vid'?`<video src="${s}" controls autoplay playsinline></video>`:`<img src="${s}" alt="${it.t}">`;
+ $('#mt').textContent=it.t;$('#ms').textContent=it.c+(it.pages?` · page ${sl+1} of ${it.pages}`:'')}
+function step(d){const it=shown[cur];
+ if(it.pages){const n=sl+d;if(n>=0&&n<it.slides.length){sl=n;return show()}}
+ cur=(cur+d+shown.length)%shown.length;sl=d<0?shown[cur].slides.length-1:0;show()}
+$('#x').onclick=close;$('#pv').onclick=()=>step(-1);$('#nx').onclick=()=>step(1);
+$('#lb').onclick=e=>{if(e.target.id==='lb'||e.target.id==='stage')close()};
+document.addEventListener('keydown',e=>{if(!$('#lb').classList.contains('open'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+render('All');
+</script>
+</body>
+</html>
